@@ -464,19 +464,20 @@ section[id] { scroll-margin-top: 64px; }
 }
 .note-title { font-size: 1.05rem; font-weight: 800; color: var(--text-main); }
 .note-desc { margin-top: 4px; font-size: 0.9rem; color: var(--text-sub); word-break: keep-all; }
-.note-card { display: flex; flex-direction: column; }
-.note-link {
-    margin-top: auto;
-    padding-top: 16px;
-    align-self: flex-start;
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: var(--primary-color);
-    text-decoration: none;
-}
-.note-link i { margin-right: 4px; }
-.note-link span { font-weight: 500; color: var(--text-sub); }
-.note-link:hover { text-decoration: underline; }
+.note-card { display: flex; flex-direction: column; padding: 28px; }
+.note-head { display: flex; align-items: center; gap: 14px; }
+.note-head .note-icon { margin-bottom: 0; flex-shrink: 0; }
+.note-title { font-size: 1.15rem; }
+.note-meta { display: flex; gap: 14px; margin-top: 4px; font-size: 0.85rem; color: var(--text-sub); }
+.note-meta i { margin-right: 4px; }
+.note-card .note-desc { margin: 16px 0 14px; font-size: 0.95rem; color: var(--text-main); }
+.note-points { margin-bottom: 14px; }
+.note-points li { font-size: 0.9rem; word-break: keep-all; }
+.note-card .note-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.note-card .note-tags .p-tech-tag { padding: 5px 12px; font-size: 0.8rem; min-height: 0; }
+.note-card .note-actions { margin: auto 0 0; gap: 10px; flex-direction: row; }
+.note-actions .btn-pdf-view { font-size: 1rem; padding: 13px 16px; }
+.note-actions .btn-pdf-download { padding: 13px 16px; }
 
 /* Education 병렬 타임라인 (위치는 JS가 data-start/data-end로 계산) */
 .edu-timeline { position: relative; }

@@ -12,39 +12,35 @@
 </head>
 <body>
 
-    <section class="container">
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="#profile" class="nav-logo">Heo Jun Hyeok</a>
+            <nav class="nav-links">
+                <a href="#profile">Profile</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#projects">Projects</a>
+                <a href="#notes">Notes</a>
+            </nav>
+        </div>
+        <div class="scroll-progress"><div class="scroll-progress-bar"></div></div>
+    </header>
+
+    <section class="container" id="profile">
         <h2 class="section-title">Profile</h2>
         <div class="intro-section">
             <div class="profile-card">
                 <img src="허준혁 증명사진.jpeg" alt="프로필 사진" class="profile-img">
                 <h3>허준혁</h3>
-                
-                <div class="job-container">
-                    <div class="job-header">
-                        <i class="fas fa-id-badge"></i>
-                        <span class="job-title">희망 직무</span>
-                    </div>
-                    
-                    <div class="job-list">
-                        <div class="job-item job-security">
-                            <i class="fas fa-shield-halved"></i>
-                            <span>Security Engineer</span>
-                        </div>
-                        <div class="job-item job-system">
-                            <i class="fas fa-server"></i>
-                            <span>System Engineer</span>
-                        </div>
-                        <div class="job-item job-network">
-                            <i class="fas fa-network-wired"></i>
-                            <span>Network Engineer</span>
-                        </div>
-                        <div class="job-item job-cloud">
-                            <i class="fas fa-cloud"></i>
-                            <span>Cloud Engineer</span>
-                        </div>
-                    </div>
+
+                <div class="current-role">
+                    <i class="fas fa-server"></i>
+                    <span class="role-name">System Engineer</span>
+                    <span class="role-company">@ 이루온</span>
                 </div>
-                
+
                 <div class="contact-info">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i> 
@@ -59,137 +55,122 @@
                 </div>
             </div>
 
-            <div class="traits-grid">
-                <div class="trait-box enhanced">
-                    <div class="trait-icon-wrap">
-                        <div class="trait-icon-circle">
-                            <i class="fas fa-book-open"></i>
-                        </div>
-                    </div>
-                    <div class="trait-title">능동적인 학습</div>
-                    <ul class="trait-checklist">
-                        <li><i class="fas fa-check"></i> 새로운 기술을 빠르게 습득</li>
-                        <li><i class="fas fa-check"></i> 실습/프로젝트에 즉시 적용</li>
-                        <li><i class="fas fa-check"></i> 학습 내용을 자가소화</li>
-                    </ul>
-                    <div class="trait-tags">
-                        <span>#Learning</span>
-                        <span>#SelfDriven</span>
-                    </div>
-                </div>
+            <div class="about-box">
+                <div class="about-title"><i class="fas fa-user"></i> About</div>
+                <p class="about-text">
+                    무선통신 솔루션 기업 이루온에서 시스템 엔지니어로 일하고 있습니다.
+                    한국폴리텍대학 클라우드보안 과정에서 네트워크, 리눅스 서버, 방화벽, AWS 인프라를 직접 구축하며 실무 기반을 다졌습니다.
+                </p>
+                <p class="about-text">
+                    구축 과정과 트러블슈팅을 꾸준히 기록하고, 새로 배운 기술은 실습과 업무에 바로 적용해 보는 방식으로 일합니다.
+                </p>
 
-                <div class="trait-box enhanced">
-                    <div class="trait-icon-wrap">
-                        <div class="trait-icon-circle">
-                            <i class="fas fa-comments"></i>
-                        </div>
-                    </div>
-                    <div class="trait-title">커뮤니케이션</div>
-                    <ul class="trait-checklist">
-                        <li><i class="fas fa-check"></i> 경청 기반 소통</li>
-                        <li><i class="fas fa-check"></i> 피드백을 명확하게 전달</li>
-                        <li><i class="fas fa-check"></i> 팀 시너지 극대화</li>
-                    </ul>
-                    <div class="trait-tags">
-                        <span>#Teamwork</span>
-                        <span>#Feedback</span>
-                    </div>
+                <div class="about-sub">관심 분야</div>
+                <div class="interest-tags">
+                    <span class="interest-security"><i class="fas fa-shield-halved"></i> Security</span>
+                    <span class="interest-network"><i class="fas fa-network-wired"></i> Network</span>
+                    <span class="interest-cloud"><i class="fas fa-cloud"></i> Cloud</span>
                 </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="trait-box enhanced">
-                    <div class="trait-icon-wrap">
-                        <div class="trait-icon-circle">
-                            <i class="fas fa-pencil-alt"></i>
-                        </div>
-                    </div>
-                    <div class="trait-title">꾸준한 기록</div>
-                    <ul class="trait-checklist">
-                        <li><i class="fas fa-check"></i> 학습 내용 정리 습관화</li>
-                        <li><i class="fas fa-check"></i> 트러블슈팅 과정 문서화</li>
-                        <li><i class="fas fa-check"></i> 지식 자산으로 축적</li>
-                    </ul>
-                    <div class="trait-tags">
-                        <span>#File</span>
-                        <span>#TroubleShooting</span>
-                    </div>
+    <section class="container" id="experience">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="timeline">
+            <div class="tl-item" style="--tl-color: #00695c;">
+                <div class="tl-date">
+                    <span>2026.01 - 현재</span>
+                    <span class="tl-badge">재직중</span>
                 </div>
+                <div class="tl-card">
+                    <div class="tl-title"><i class="fas fa-building"></i> 이루온</div>
+                    <div class="tl-sub">시스템 엔지니어 (System Engineer)</div>
+                    <p class="exp-summary">통신사 IMS·5G 코어망 장비와 Linux 서버의 점검, 업그레이드, 보안 조치를 담당합니다.</p>
 
-                <div class="trait-box enhanced">
-                    <div class="trait-icon-wrap">
-                        <div class="trait-icon-circle">
-                            <i class="fas fa-sticky-note"></i>
+                    <div class="exp-stats">
+                        <div class="exp-stat">
+                            <span class="stat-num">76<small>대</small></span>
+                            <span class="stat-label">관리 대상 Access Probe 서버</span>
+                        </div>
+                        <div class="exp-stat">
+                            <span class="stat-num">5<small>종</small></span>
+                            <span class="stat-label">코어망 장비 월 정기점검</span>
+                        </div>
+                        <div class="exp-stat">
+                            <span class="stat-num">연 2<small>회</small></span>
+                            <span class="stat-label">보안 취약점 진단·조치</span>
                         </div>
                     </div>
-                    <div class="trait-title">꼼꼼한 메모</div>
-                    <ul class="trait-checklist">
-                        <li><i class="fas fa-check"></i> 아이디어 즉시 기록</li>
-                        <li><i class="fas fa-check"></i> 중요 정보 구조화</li>
-                        <li><i class="fas fa-check"></i> Notion/메모앱 적극 활용</li>
-                    </ul>
-                    <div class="trait-tags">
-                        <span>#Thinking</span>
-                        <span>#NoteTaker</span>
+
+                    <div class="exp-duties">
+                        <div class="duty">
+                            <div class="duty-head"><i class="fas fa-clipboard-check"></i> 장비 운영·점검</div>
+                            <ul>
+                                <li>IBCF, vTAS, DRA, NRF, Femto Gateway 월 1회 점검 및 보고서 작성</li>
+                                <li>vIBCF 호 수용 모니터링, PKG 적용 작업 참여</li>
+                            </ul>
+                        </div>
+                        <div class="duty">
+                            <div class="duty-head"><i class="fas fa-arrow-up-right-dots"></i> 서버 OS 업그레이드</div>
+                            <ul>
+                                <li>Access Probe 서버 CentOS 7.5 → RHEL 9.2 업그레이드, 이중화 구성에서 한쪽씩 순차 작업</li>
+                                <li>OS 설치 절차서 작성 및 4차 개정</li>
+                            </ul>
+                        </div>
+                        <div class="duty">
+                            <div class="duty-head"><i class="fas fa-user-shield"></i> 보안 취약점 조치</div>
+                            <ul>
+                                <li>진단 결과(OS·DB·WAS)에서 취약 항목을 분류해 조치 (비밀번호 정책, 계정 잠금, 불필요 서비스 중지 등)</li>
+                                <li>서비스 영향 항목은 근거를 정리해 예외처리</li>
+                            </ul>
+                        </div>
+                        <div class="duty">
+                            <div class="duty-head"><i class="fas fa-tower-cell"></i> 현장 운영</div>
+                            <ul>
+                                <li>군부대 현장 MEC 시스템 담당</li>
+                                <li>서버 디스크 교체 작업</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="container">
+    <section class="container" id="education">
         <h2 class="section-title">Education</h2>
-        
-        <div class="gantt-wrapper">
-            <div class="year-axis">
-                <span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span>
-            </div>
-            <div class="base-line">
-                <div class="axis-dot" style="left: 2%;"></div>
-                <div class="axis-dot" style="left: 47%;"></div>
-                <div class="axis-dot" style="left: 80%;"></div>
-                <div class="axis-dot" style="left: 98%;"></div>
-            </div>
-            <div class="bars-container">
-                <div class="gantt-bar bar-univ" style="left: 2%; width: 98%;">
-                    <div class="bar-content">
-                        <span class="bar-title">한밭대학교 (산업경영공학)</span>
-                        <span class="bar-date">2019.03 - 2026.02 (졸업예정)</span>
-                    </div>
-                </div>
-                <div class="gantt-bar bar-academy" style="left: 47%; width: 10%;">
-                    <div class="bar-content">
-                        <span class="bar-title">코리아IT아카데미</span>
-                        <span class="bar-date">22.07 - 22.09</span>
-                    </div>
-                </div>
-                <div class="gantt-bar bar-poly" style="left: 80%; width: 14%;">
-                    <div class="bar-content">
-                        <span class="bar-title">한국폴리텍대학 (클라우드보안)</span>
-                        <span class="bar-date">25.03 - 25.12</span>
-                    </div>
-                </div>
-            </div>
-        </div>
 
-        <div class="mobile-history-list">
-            <div class="m-history-item" style="border-left-color: #ffe082;"> 
-                <div class="m-date">2019.03 - 2026.02</div>
-                <div class="m-title">한밭대학교</div>
-                <div class="m-desc">산업경영공학과 (졸업 예정)</div>
-            </div>
-            <div class="m-history-item" style="border-left-color: #e57373;"> 
-                <div class="m-date">2022.07 - 2022.09</div>
-                <div class="m-title">코리아IT아카데미</div>
-                <div class="m-desc">Java, DBMS, HTML5/CSS3 과정 수료</div>
-            </div>
-            <div class="m-history-item" style="border-left-color: #64b5f6;"> 
-                <div class="m-date">2025.03 - 2025.12</div>
-                <div class="m-title">한국폴리텍대학 (클라우드보안)</div>
-                <div class="m-desc">클라우드 인프라 구축 및 보안 엔지니어링 과정 수료</div>
+        <div class="edu-timeline">
+            <div class="edu-axis"></div>
+            <div class="edu-lanes"></div>
+            <svg class="edu-links"></svg>
+
+            <div class="edu-cards">
+                <div class="edu-card" data-start="2019-03" data-end="2026-02" data-lane="0" style="--c: #f0b400;">
+                    <div class="edu-date">2019.03 - 2026.02</div>
+                    <div class="edu-title"><i class="fas fa-graduation-cap"></i> 한밭대학교</div>
+                    <div class="edu-sub">산업경영공학과 졸업</div>
+                </div>
+
+                <div class="edu-card" data-start="2025-03" data-end="2025-12" data-lane="1" style="--c: #1e88e5;">
+                    <div class="edu-date">2025.03 - 2025.12</div>
+                    <div class="edu-title"><i class="fas fa-cloud"></i> 한국폴리텍대학</div>
+                    <div class="edu-sub">클라우드보안과</div>
+                    <div class="edu-desc">클라우드 인프라 구축 및 보안 엔지니어링 과정 수료</div>
+                </div>
+
+                <div class="edu-card" data-start="2022-07" data-end="2022-09" data-lane="1" style="--c: #e57373;">
+                    <div class="edu-date">2022.07 - 2022.09</div>
+                    <div class="edu-title"><i class="fas fa-laptop-code"></i> 코리아IT아카데미</div>
+                    <div class="edu-desc">Java, DBMS, HTML5/CSS3 과정 수료</div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="container">
+    <section class="container" id="skills">
         <h2 class="section-title">Skills</h2>
         
         <div class="skill-group">
@@ -325,72 +306,15 @@
 
             </div>
         </div>
-
-        <div class="skill-group">
-            <div class="skill-label">Etc</div>
-            <div class="skill-list">
-                
-                <div class="skill-item etc">
-                    <div class="skill-header">
-                        <i class="fas fa-pen-square"></i>
-                        <span class="skill-title-text">Notion</span>
-                    </div>
-                    <div class="skill-body">
-                        <div class="skill-desc">프로젝트 일정 관리, 트러블슈팅 문서화 및 지식 베이스 구축.</div>
-                    </div>
-                </div>
-
-                <div class="skill-item etc">
-                    <div class="skill-header">
-                        <i class="fas fa-file-powerpoint"></i>
-                        <span class="skill-title-text">PPT</span>
-                    </div>
-                    <div class="skill-body">
-                        <div class="skill-desc">가독성 높은 발표 자료 제작, 제안서 및 결과 보고서 작성.</div>
-                    </div>
-                </div>
-
-                <div class="skill-item etc">
-                    <div class="skill-header">
-                        <i class="fas fa-file-excel"></i>
-                        <span class="skill-title-text">Excel</span>
-                    </div>
-                    <div class="skill-body">
-                        <div class="skill-desc">데이터 정리, 통계 분석 및 함수 활용을 통한 문서 관리.</div>
-                    </div>
-                </div>
-
-                <div class="skill-item etc">
-                    <div class="skill-header">
-                        <i class="fas fa-file-word"></i>
-                        <span class="skill-title-text">Word</span>
-                    </div>
-                    <div class="skill-body">
-                        <div class="skill-desc">비즈니스 문서 표준화 및 기술 문서(매뉴얼) 작성.</div>
-                    </div>
-                </div>
-
-                <div class="skill-item etc">
-                    <div class="skill-header">
-                        <i class="fas fa-file-lines"></i>
-                        <span class="skill-title-text">HWP</span>
-                    </div>
-                    <div class="skill-body">
-                        <div class="skill-desc">공공기관 문서 양식 준수 및 한글 문서 편집 능숙.</div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
     </section>
 
-    <section class="container">
+    <section class="container" id="certifications">
         <h2 class="section-title">Certifications</h2>
         
         <div class="cert-container">
             
             <div class="cert-wrapper" id="cert1">
-                <div class="cert-header-card" onclick="toggleCert('cert1')">
+                <div class="cert-header-card">
                     <div class="cert-header-left">
                         <!-- Microsoft 아이콘으로 변경 -->
                         <div class="cert-icon"><i class="fab fa-microsoft"></i></div>
@@ -399,7 +323,6 @@
                             <p>2025.12 | Microsoft</p>
                         </div>
                     </div>
-                    <i class="fas fa-chevron-down cert-toggle-icon"></i>
                 </div>
                 <div class="cert-detail">
                     <div class="cert-detail-content">
@@ -411,7 +334,7 @@
             </div>
 
             <div class="cert-wrapper" id="cert2">
-                <div class="cert-header-card" onclick="toggleCert('cert2')">
+                <div class="cert-header-card">
                     <div class="cert-header-left">
                         <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
                         <div class="cert-info">
@@ -419,7 +342,6 @@
                             <p>2025.11 | Cisco</p>
                         </div>
                     </div>
-                    <i class="fas fa-chevron-down cert-toggle-icon"></i>
                 </div>
                 <div class="cert-detail">
                     <div class="cert-detail-content">
@@ -430,7 +352,7 @@
             </div>
 
             <div class="cert-wrapper" id="cert3">
-                <div class="cert-header-card" onclick="toggleCert('cert3')">
+                <div class="cert-header-card">
                     <div class="cert-header-left">
                         <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
                         <div class="cert-info">
@@ -438,7 +360,6 @@
                             <p>2025.07 | ICQA</p>
                         </div>
                     </div>
-                    <i class="fas fa-chevron-down cert-toggle-icon"></i>
                 </div>
                 <div class="cert-detail">
                     <div class="cert-detail-content">
@@ -449,7 +370,7 @@
             </div>
 
             <div class="cert-wrapper" id="cert4">
-                <div class="cert-header-card" onclick="toggleCert('cert4')">
+                <div class="cert-header-card">
                     <div class="cert-header-left">
                         <div class="cert-icon"><i class="fab fa-linux"></i></div>
                         <div class="cert-info">
@@ -457,7 +378,6 @@
                             <p>2025.07 | KAIT</p>
                         </div>
                     </div>
-                    <i class="fas fa-chevron-down cert-toggle-icon"></i>
                 </div>
                 <div class="cert-detail">
                     <div class="cert-detail-content">
@@ -470,11 +390,11 @@
         </div>
     </section>
 
-    <section class="container">
-        <h2 class="section-title">Projects</h2>
+    <section class="container" id="projects">
+        <h2 class="section-title">Projects <span class="title-note">교육 과정</span></h2>
 
         <div class="project-wrapper" id="project1">
-            <div class="project-header-card" onclick="toggleProject('project1')">
+            <div class="project-header-card">
                 <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
                 <div class="project-info">
                     <div class="project-top-row">
@@ -487,11 +407,6 @@
                     <p class="project-desc">
                         DMZ/Internal Zone 분리 및 방화벽 정책 설계를 통한 보안 인프라 구축 프로젝트.
                     </p>
-                </div>
-                <i class="fas fa-chevron-down toggle-icon"></i>
-                
-                <div class="hover-overlay">
-                    <span class="hover-text">눌러서 자세히 보기 👆</span>
                 </div>
             </div>
             
@@ -571,7 +486,7 @@
         </div>
 
         <div class="project-wrapper" id="project2">
-            <div class="project-header-card" onclick="toggleProject('project2')">
+            <div class="project-header-card">
                 <div class="project-icon"><i class="fas fa-cube"></i></div>
                 <div class="project-info">
                     <div class="project-top-row">
@@ -584,11 +499,6 @@
                     <p class="project-desc">
                         라즈베리파이와 Velocity 프록시를 활용한 서버 부하 분산 및 Python GUI 관리 도구 개발 프로젝트.
                     </p>
-                </div>
-                <i class="fas fa-chevron-down toggle-icon"></i>
-
-                <div class="hover-overlay">
-                    <span class="hover-text">눌러서 자세히 보기 👆</span>
                 </div>
             </div>
             
@@ -675,21 +585,38 @@
 
     </section>
 
+    <section class="container" id="notes">
+        <h2 class="section-title">Study Notes</h2>
+
+        <div class="note-grid">
+            <div class="note-card">
+                <div class="note-icon"><i class="fab fa-redhat"></i></div>
+                <div class="note-title">RHEL 9.4 설치 절차서</div>
+                <div class="note-desc">BIOS, iLO, RAID 구성부터 OS 기본 설정까지</div>
+                <a class="note-link" href="rhel94-install.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 11쪽</span></a>
+            </div>
+            <div class="note-card">
+                <div class="note-icon"><i class="fas fa-display"></i></div>
+                <div class="note-title">X11 Forwarding 환경 구축</div>
+                <div class="note-desc">KVM GUI를 원격으로 실행하기 위한 설정 가이드</div>
+                <a class="note-link" href="x11-forwarding.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 6쪽</span></a>
+            </div>
+            <div class="note-card">
+                <div class="note-icon"><i class="fas fa-chart-column"></i></div>
+                <div class="note-title">IBCF EMS 통계 항목 정리</div>
+                <div class="note-desc">SIP·IBCF·TrGW 통계 항목의 의미와 호 흐름</div>
+                <a class="note-link" href="ibcf-ems-stats.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 32쪽</span></a>
+            </div>
+            <div class="note-card">
+                <div class="note-icon"><i class="fas fa-database"></i></div>
+                <div class="note-title">Oracle 19c 설치 절차서</div>
+                <div class="note-desc">RHEL 9에서 패치 적용 설치, systemd로 리스너 자동 기동 구성</div>
+                <a class="note-link" href="oracle19c-install.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 18쪽</span></a>
+            </div>
+        </div>
+    </section>
+
     <script>
-        function toggleProject(id) {
-            const projectWrapper = document.getElementById(id);
-            projectWrapper.classList.toggle('active');
-        }
-
-        function toggleCert(id) {
-            const certWrapper = document.getElementById(id);
-            certWrapper.classList.toggle('active');
-        }
-
-        function toggleSkill(element) {
-            element.classList.toggle('active');
-        }
-
         function copyText(text, element) {
             navigator.clipboard.writeText(text).then(() => {
                 const originalClass = element.className;
@@ -701,8 +628,134 @@
                 alert("복사에 실패했습니다.");
             });
         }
+
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const navBox = document.querySelector('.nav-links');
+        const progressBar = document.querySelector('.scroll-progress-bar');
+        const sections = Array.from(navLinks).map(link => document.querySelector(link.getAttribute('href')));
+        let ticking = false;
+
+        function updateNav() {
+            const scrollTop = window.scrollY;
+            const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+            progressBar.style.width = (maxScroll > 0 ? (scrollTop / maxScroll) * 100 : 0) + '%';
+
+            let current = 0;
+            sections.forEach((sec, i) => {
+                if (sec.getBoundingClientRect().top <= 120) current = i;
+            });
+            if (scrollTop >= maxScroll - 2) current = sections.length - 1;
+
+            navLinks.forEach((link, i) => {
+                const isActive = i === current;
+                if (isActive && !link.classList.contains('active')) {
+                    navBox.scrollTo({ left: link.offsetLeft - navBox.clientWidth / 2 + link.clientWidth / 2, behavior: 'smooth' });
+                }
+                link.classList.toggle('active', isActive);
+            });
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(updateNav);
+                ticking = true;
+            }
+        });
+        window.addEventListener('resize', updateNav);
+        updateNav();
+
+        function toMonth(s) {
+            const [y, m] = s.split('-').map(Number);
+            return y * 12 + (m - 1);
+        }
+
+        function drawEduTimeline() {
+            const wrap = document.querySelector('.edu-timeline');
+            if (!wrap) return;
+            const axis = wrap.querySelector('.edu-axis');
+            const lanes = wrap.querySelector('.edu-lanes');
+            const svg = wrap.querySelector('.edu-links');
+            const cards = Array.from(wrap.querySelectorAll('.edu-card'));
+            const mobile = window.innerWidth <= 768;
+
+            const pxPerMonth = mobile ? 5 : 7;
+            const axisW = mobile ? 38 : 52;
+            const laneGap = mobile ? 16 : 22;
+            const barW = mobile ? 10 : 12;
+            const linkGap = mobile ? 18 : 40;
+            const laneCount = Math.max(...cards.map(c => Number(c.dataset.lane))) + 1;
+            const cardsLeft = axisW + laneCount * laneGap + linkGap;
+
+            const items = cards.map(c => ({
+                el: c,
+                start: toMonth(c.dataset.start),
+                end: toMonth(c.dataset.end) + 1,
+                lane: Number(c.dataset.lane),
+                color: getComputedStyle(c).getPropertyValue('--c').trim()
+            }));
+            const top = Math.max(...items.map(i => i.end)) + 2;
+            const bottom = Math.min(...items.map(i => i.start)) - 2;
+            const y = m => (top - m) * pxPerMonth;
+            const chartH = y(bottom);
+
+            axis.innerHTML = '';
+            for (let yr = Math.floor(top / 12); yr * 12 >= bottom; yr--) {
+                const m = yr * 12;
+                if (m > top) continue;
+                const tick = document.createElement('div');
+                tick.className = 'edu-tick';
+                tick.style.top = y(m) + 'px';
+                tick.style.width = (cardsLeft - linkGap / 2) + 'px';
+                tick.innerHTML = '<span>' + yr + '</span>';
+                axis.appendChild(tick);
+            }
+
+            lanes.innerHTML = '';
+            wrap.classList.add('ready');
+            const cardsBox = wrap.querySelector('.edu-cards');
+            cardsBox.style.left = cardsLeft + 'px';
+
+            const placed = items.slice().sort((a, b) => b.end - a.end);
+            let nextFree = 0;
+            const links = [];
+            placed.forEach(it => {
+                const barTop = y(it.end);
+                const barX = axisW + it.lane * laneGap;
+
+                const bar = document.createElement('div');
+                bar.className = 'edu-bar';
+                bar.style.cssText = `top:${barTop}px;height:${y(it.start) - barTop}px;left:${barX}px;width:${barW}px;background:${it.color};`;
+                lanes.appendChild(bar);
+                it.bar = bar;
+
+                const cardTop = Math.max(barTop - 6, nextFree);
+                it.el.style.top = cardTop + 'px';
+                nextFree = cardTop + it.el.offsetHeight + 14;
+
+                const sx = barX + barW;
+                const sy = barTop + 6;
+                const ex = cardsLeft;
+                const ey = cardTop + 22;
+                const mx = sx + (ex - sx) / 2;
+                links.push(`<path d="M${sx},${sy} H${mx} V${ey} H${ex}" stroke="${it.color}" />`);
+                links.push(`<circle cx="${sx}" cy="${sy}" r="3" fill="${it.color}" />`);
+
+                it.el.onmouseenter = () => bar.classList.add('hl');
+                it.el.onmouseleave = () => bar.classList.remove('hl');
+            });
+
+            const totalH = Math.max(chartH, nextFree);
+            wrap.style.height = totalH + 'px';
+            svg.setAttribute('width', cardsLeft);
+            svg.setAttribute('height', totalH);
+            svg.innerHTML = links.join('');
+        }
+
+        window.addEventListener('resize', drawEduTimeline);
+        window.addEventListener('load', drawEduTimeline);
+        drawEduTimeline();
     </script>
 
 </body>
 </html>
-

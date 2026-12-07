@@ -1081,3 +1081,10 @@ section[id] { scroll-margin-top: 64px; }
         font-size: 1.1rem;
     }
 }
+.note-card .btn-video-sm i { color: #e53935; }
+.note-meta { flex-wrap: wrap; row-gap: 2px; }
+.note-meta span { white-space: nowrap; }
+.note-card .note-actions a { white-space: nowrap; }
+@media (max-width: 768px) {
+    .note-card .note-actions a { padding: 12px 10px; font-size: 0.95rem; }
+}

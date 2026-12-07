@@ -110,6 +110,7 @@
                             <ul>
                                 <li>IBCF, vTAS, DRA, NRF, Femto Gateway 월 1회 점검 및 보고서 작성</li>
                                 <li>vIBCF 호 수용 모니터링, PKG 적용 작업 참여</li>
+                                <li>서비스 영향이 적은 야간 작업 시간(23:30~03:00)에 점검·작업 수행</li>
                             </ul>
                         </div>
                         <div class="duty">
@@ -129,6 +130,7 @@
                         <div class="duty">
                             <div class="duty-head"><i class="fas fa-tower-cell"></i> 현장 운영</div>
                             <ul>
+                                <li>수도권, 영남, 충청, 강원 등 전국 현장 출장 작업 대응</li>
                                 <li>군부대 현장 MEC 시스템 담당</li>
                                 <li>서버 디스크 교체 작업</li>
                             </ul>
@@ -586,32 +588,111 @@
     </section>
 
     <section class="container" id="notes">
-        <h2 class="section-title">Study Notes</h2>
+        <h2 class="section-title">Study Notes <span class="title-note">업무 학습 문서</span></h2>
 
         <div class="note-grid">
             <div class="note-card">
-                <div class="note-icon"><i class="fab fa-redhat"></i></div>
-                <div class="note-title">RHEL 9.4 설치 절차서</div>
-                <div class="note-desc">BIOS, iLO, RAID 구성부터 OS 기본 설정까지</div>
-                <a class="note-link" href="rhel94-install.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 11쪽</span></a>
+                <div class="note-head">
+                    <div class="note-icon"><i class="fab fa-redhat"></i></div>
+                    <div>
+                        <div class="note-title">RHEL 9.4 설치 절차서</div>
+                        <div class="note-meta"><span><i class="far fa-calendar-alt"></i> 2026.03</span><span><i class="far fa-file-alt"></i> 11쪽</span></div>
+                    </div>
+                </div>
+                <p class="note-desc">HPE ProLiant 서버를 OS 설치부터 운영 투입 직전 상태까지 만드는 절차</p>
+                <ul class="p-list note-points">
+                    <li>BIOS Workload Profile, iLO 계정, RAID 10 구성</li>
+                    <li>표준 파티션 수동 구성 후 Minimal Install</li>
+                    <li>네트워크, ISO 로컬 저장소, 접속 경고문, 기본 패키지 설정</li>
+                </ul>
+                <div class="p-tech-container note-tags">
+                    <span class="p-tech-tag">HPE iLO 5</span>
+                    <span class="p-tech-tag">RAID 10</span>
+                    <span class="p-tech-tag">RHEL 9.4</span>
+                    <span class="p-tech-tag">nmtui</span>
+                    <span class="p-tech-tag">dnf</span>
+                </div>
+                <div class="pdf-actions note-actions">
+                    <a href="rhel94-install.pdf" target="_blank" rel="noopener" class="btn-pdf-view"><i class="fas fa-file-pdf"></i> PDF 보기</a>
+                    <a href="rhel94-install.pdf" download class="btn-pdf-download"><i class="fas fa-download"></i> 다운로드</a>
+                </div>
             </div>
             <div class="note-card">
-                <div class="note-icon"><i class="fas fa-display"></i></div>
-                <div class="note-title">X11 Forwarding 환경 구축</div>
-                <div class="note-desc">KVM GUI를 원격으로 실행하기 위한 설정 가이드</div>
-                <a class="note-link" href="x11-forwarding.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 6쪽</span></a>
+                <div class="note-head">
+                    <div class="note-icon"><i class="fas fa-display"></i></div>
+                    <div>
+                        <div class="note-title">X11 Forwarding 환경 구축</div>
+                        <div class="note-meta"><span><i class="far fa-calendar-alt"></i> 2026.04</span><span><i class="far fa-file-alt"></i> 6쪽</span></div>
+                    </div>
+                </div>
+                <p class="note-desc">GUI가 없는 서버에서 virt-manager 화면을 내 PC로 띄우는 방법</p>
+                <ul class="p-list note-points">
+                    <li>Xming과 SSH X11 Forwarding 동작 원리 정리</li>
+                    <li>root 접속 가능/불가 두 가지 경우로 나눠 절차 작성</li>
+                    <li>일반 계정에서 root로 X11 인증키(xauth) 넘기는 방법</li>
+                </ul>
+                <div class="p-tech-container note-tags">
+                    <span class="p-tech-tag">SSH</span>
+                    <span class="p-tech-tag">X11</span>
+                    <span class="p-tech-tag">xauth</span>
+                    <span class="p-tech-tag">KVM</span>
+                    <span class="p-tech-tag">virt-manager</span>
+                </div>
+                <div class="pdf-actions note-actions">
+                    <a href="x11-forwarding.pdf" target="_blank" rel="noopener" class="btn-pdf-view"><i class="fas fa-file-pdf"></i> PDF 보기</a>
+                    <a href="x11-forwarding.pdf" download class="btn-pdf-download"><i class="fas fa-download"></i> 다운로드</a>
+                </div>
             </div>
             <div class="note-card">
-                <div class="note-icon"><i class="fas fa-chart-column"></i></div>
-                <div class="note-title">IBCF EMS 통계 항목 정리</div>
-                <div class="note-desc">SIP·IBCF·TrGW 통계 항목의 의미와 호 흐름</div>
-                <a class="note-link" href="ibcf-ems-stats.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 32쪽</span></a>
+                <div class="note-head">
+                    <div class="note-icon"><i class="fas fa-database"></i></div>
+                    <div>
+                        <div class="note-title">Oracle 19c 설치 절차서</div>
+                        <div class="note-meta"><span><i class="far fa-calendar-alt"></i> 2026.02</span><span><i class="far fa-file-alt"></i> 18쪽</span></div>
+                    </div>
+                </div>
+                <p class="note-desc">RHEL 9에 Oracle 19c를 RU 패치와 함께 설치하고 자동 기동까지 구성</p>
+                <ul class="p-list note-points">
+                    <li>커널 파라미터, 자원 제한, 계정, 환경변수 사전 준비</li>
+                    <li>runInstaller -applyRU로 패치 적용 설치, netca, dbca</li>
+                    <li>systemd 서비스로 리스너 자동 기동 구성</li>
+                </ul>
+                <div class="p-tech-container note-tags">
+                    <span class="p-tech-tag">Oracle 19c</span>
+                    <span class="p-tech-tag">OPatch</span>
+                    <span class="p-tech-tag">netca / dbca</span>
+                    <span class="p-tech-tag">systemd</span>
+                </div>
+                <div class="pdf-actions note-actions">
+                    <a href="oracle19c-install.pdf" target="_blank" rel="noopener" class="btn-pdf-view"><i class="fas fa-file-pdf"></i> PDF 보기</a>
+                    <a href="oracle19c-install.pdf" download class="btn-pdf-download"><i class="fas fa-download"></i> 다운로드</a>
+                </div>
             </div>
             <div class="note-card">
-                <div class="note-icon"><i class="fas fa-database"></i></div>
-                <div class="note-title">Oracle 19c 설치 절차서</div>
-                <div class="note-desc">RHEL 9에서 패치 적용 설치, systemd로 리스너 자동 기동 구성</div>
-                <a class="note-link" href="oracle19c-install.pdf" target="_blank" rel="noopener"><i class="far fa-file-pdf"></i> PDF 보기 <span>· 18쪽</span></a>
+                <div class="note-head">
+                    <div class="note-icon"><i class="fas fa-chart-column"></i></div>
+                    <div>
+                        <div class="note-title">IBCF EMS 통계 항목 정리</div>
+                        <div class="note-meta"><span><i class="far fa-calendar-alt"></i> 2026.10</span><span><i class="far fa-file-alt"></i> 32쪽</span></div>
+                    </div>
+                </div>
+                <p class="note-desc">모니터링 중 EMS 통계 값이 무엇을 뜻하는지 바로 찾기 위한 참고 자료</p>
+                <ul class="p-list note-points">
+                    <li>EMS, SIP, IBCF, TrGW, Resource 통계 필드별 의미 정리</li>
+                    <li>호 방향(IB/OB)과 구간(ORI/TERM)별 통계 위치 정리</li>
+                    <li>자주 보이는 SIP 응답 코드와 함께 볼 통계 항목 매핑</li>
+                </ul>
+                <div class="p-tech-container note-tags">
+                    <span class="p-tech-tag">IMS</span>
+                    <span class="p-tech-tag">SIP</span>
+                    <span class="p-tech-tag">IBCF</span>
+                    <span class="p-tech-tag">TrGW</span>
+                    <span class="p-tech-tag">EMS</span>
+                </div>
+                <div class="pdf-actions note-actions">
+                    <a href="ibcf-ems-stats.pdf" target="_blank" rel="noopener" class="btn-pdf-view"><i class="fas fa-file-pdf"></i> PDF 보기</a>
+                    <a href="ibcf-ems-stats.pdf" download class="btn-pdf-download"><i class="fas fa-download"></i> 다운로드</a>
+                </div>
             </div>
         </div>
     </section>
